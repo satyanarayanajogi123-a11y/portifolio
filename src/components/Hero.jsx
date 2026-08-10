@@ -119,7 +119,7 @@ export default function Hero() {
               </a>
 
               <a
-                href="/Satyanarayana_ATS_resume.pdf"
+                href={`${import.meta.env.BASE_URL}Satyanarayana_ATS_resume.pdf`}
                 download="Satyanarayana_ATS_resume.pdf"
                 className="btn btn-secondary"
                 style={{ flex: '1 1 160px' }}

@@ -144,7 +144,7 @@ export default function Navbar() {
           })}
 
           <a
-            href="/Satyanarayana_ATS_resume.pdf"
+            href={`${import.meta.env.BASE_URL}Satyanarayana_ATS_resume.pdf`}
             download="Satyanarayana_ATS_resume.pdf"
             className="btn btn-primary"
             style={{ padding: '6px 14px', fontSize: '0.82rem' }}
@@ -218,7 +218,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="/Satyanarayana_ATS_resume.pdf"
+            href={`${import.meta.env.BASE_URL}Satyanarayana_ATS_resume.pdf`}
             download="Satyanarayana_ATS_resume.pdf"
             className="btn btn-primary"
             style={{ marginTop: '10px', width: '100%' }}

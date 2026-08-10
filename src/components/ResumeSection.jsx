@@ -65,7 +65,7 @@ export default function ResumeSection() {
 
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px', width: '100%', maxWidth: '320px' }}>
               <a
-                href="/Satyanarayana_ATS_resume.pdf"
+                href={`${import.meta.env.BASE_URL}Satyanarayana_ATS_resume.pdf`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-secondary"
@@ -75,7 +75,7 @@ export default function ResumeSection() {
               </a>
 
               <a
-                href="/Satyanarayana_ATS_resume.pdf"
+                href={`${import.meta.env.BASE_URL}Satyanarayana_ATS_resume.pdf`}
                 download="Satyanarayana_ATS_resume.pdf"
                 className="btn btn-primary"
                 style={{ flex: '1 1 140px' }}
